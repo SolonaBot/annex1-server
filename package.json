@@ -1,0 +1,18 @@
+{
+  "name": "annex1-server",
+  "version": "0.1.0",
+  "description": "MCP server for EU GMP Annex 1",
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p build && cp src/index.js build/index.js && chmod +x build/index.js",
+    "dev": "echo 'No dev script for JS'"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
